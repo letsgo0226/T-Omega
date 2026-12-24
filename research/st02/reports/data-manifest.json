@@ -1,0 +1,72 @@
+[
+  {
+    "file": "BTCUSDT-2020.json",
+    "sha256": "8a10b39e58318e3ca3aebf1ea478c77342493caf816d3bc463250ed2f409f084",
+    "rows": 366
+  },
+  {
+    "file": "BTCUSDT-2021.json",
+    "sha256": "b624da7b1b7a078f8cc2b63408bf9550a1a2b3b4c656432960c1923b90519b74",
+    "rows": 365
+  },
+  {
+    "file": "BTCUSDT-2022.json",
+    "sha256": "c50939db5c392868c33a185f3614a6cc8179bdeab81d2a5428c834c3e16be4c6",
+    "rows": 365
+  },
+  {
+    "file": "BTCUSDT-2023.json",
+    "sha256": "b3bcb253bef58b3de6968e1e32fe0bf84ff8160d980535302c744607763b4622",
+    "rows": 365
+  },
+  {
+    "file": "BTCUSDT-2024.json",
+    "sha256": "ad38ec77e4e325f937b3b16bf0bf65240ffde0fa307689a596e1aca70dc04276",
+    "rows": 366
+  },
+  {
+    "file": "BTCUSDT-2025.json",
+    "sha256": "214fce9dfc03edcf62b04da83b5c83aaf4ba574abfd3999971a322ae5ed1c4c0",
+    "rows": 365
+  },
+  {
+    "file": "BTCUSDT-2026.json",
+    "sha256": "5f80675473db5cdb1b8871f8b18817bbb49ef2d2651f0d1e06bb4bec3c22960c",
+    "rows": 1
+  },
+  {
+    "file": "ETHUSDT-2020.json",
+    "sha256": "d88a7f95f672eae75aefbd0a59d94d1db76b8b27272864ca247f414e8ea7f330",
+    "rows": 366
+  },
+  {
+    "file": "ETHUSDT-2021.json",
+    "sha256": "efebc9557ac848b3d3cdaef434ddafc729e15a3a3a1c4d0de8c84b8b15032e0b",
+    "rows": 365
+  },
+  {
+    "file": "ETHUSDT-2022.json",
+    "sha256": "223ab47122d494b1833f718f888b5391f7e175a655ea7f1db9df844d7cd89930",
+    "rows": 365
+  },
+  {
+    "file": "ETHUSDT-2023.json",
+    "sha256": "2b6eca5136bdbab1a04b814fff95ea01837acba788913feb9e5a6de0cdf854e9",
+    "rows": 365
+  },
+  {
+    "file": "ETHUSDT-2024.json",
+    "sha256": "b380cd75d6cc1f37509ba9a7dc703af3e34f8204f5501951afb0891a2d597d80",
+    "rows": 366
+  },
+  {
+    "file": "ETHUSDT-2025.json",
+    "sha256": "72e3fe9c7a7cd1b0ad55b2d904290d2e486ef67f32c74263782a3a9f33f0ec5d",
+    "rows": 365
+  },
+  {
+    "file": "ETHUSDT-2026.json",
+    "sha256": "e3cda63e0f8b13d1ebf80c2fc526b00a5e1e2f87a549cd5b4511f07af7ff8615",
+    "rows": 1
+  }
+]

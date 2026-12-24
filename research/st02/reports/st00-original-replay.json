@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "real_capital": 0,
+  "real_orders": 0,
+  "core_sha256": "94163fabec72c246048dac1c330f6d8d2e95c929c4c7ed34d8875eacfc20166a",
+  "virtual_initial": 10000,
+  "virtual_final": 8857.362897759378,
+  "benchmark_before_costs": 9333.488522962762,
+  "max_drawdown": 0.1407320007804439
+}

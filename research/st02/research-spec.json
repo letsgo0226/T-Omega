@@ -1,0 +1,14 @@
+{
+ "scope": "offline illustrative research; real_capital_NTD=0; no account, order, leverage, or live deployment",
+ "symbols": ["BTCUSDT","ETHUSDT"],
+ "data": "Binance spot UTC 1d OHLCV from 2020-01-01 through 2026-01-01 inclusive",
+ "splits_utc": {"training":["2020-04-01","2023-01-01"],"validation":["2023-01-01","2024-01-01"],"holdout":["2024-01-01","2026-01-01"]},
+ "universe": ["SMA20_60","SMA20_90","SMA10_30","MOM20","MOM60","MOM90","CASH"],
+ "benchmarks":["buy_hold_full","constant_25pct_rebalanced"],
+ "selection":"training score CAGR - 2*maxDD (positive drawdown magnitude), select top three per asset at fixed 25 bps one-way cost; choose best of shortlist on validation only; lock before evaluating 2024–2025 holdout; ties by name",
+ "cost_scenarios_bps":[10,25,50],
+ "cost_model":"25 bps baseline illustration: 10 fee + 5 slippage + 10 reserve for impact/tax/other, not actual account fees or tax law; sensitivities 10 and 50 bps aggregate",
+ "risk":"candidate maximum target exposure .25, no borrowing or shorting; stop after pretrade peak-to-open drawdown >= .15, liquidate at modeled next available open; no reentry; gap risk remains",
+ "fill":"prior completed close signal; next open price net modeled proportional transaction costs; last open liquidation; no actual trades or guarantee of executable fills",
+ "constraints":"fixed universe; no input from user finances; no public write; no paid service"
+}

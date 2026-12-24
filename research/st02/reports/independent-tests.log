@@ -1,0 +1,17 @@
+test_buyhold_closed_form (test_model.Independent.test_buyhold_closed_form) ... ok
+test_cash_zero (test_model.Independent.test_cash_zero) ... ok
+test_cost_monotone_single_trade (test_model.Independent.test_cost_monotone_single_trade) ... ok
+test_data (test_model.Independent.test_data) ... ok
+test_gap_stop_not_guaranteed (test_model.Independent.test_gap_stop_not_guaranteed) ... ok
+test_invalid_exposure (test_model.Independent.test_invalid_exposure) ... ok
+test_no_future (test_model.Independent.test_no_future) ... ok
+test_no_leverage_and_stop (test_model.Independent.test_no_leverage_and_stop) ... ok
+test_rebalance_decimal (test_model.Independent.test_rebalance_decimal) ... ok
+test_bad_types (test_risk_control.Risk.test_bad_types) ... ok
+test_bounded_grid (test_risk_control.Risk.test_bounded_grid) ... ok
+test_latched (test_risk_control.Risk.test_latched) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.466s
+
+OK

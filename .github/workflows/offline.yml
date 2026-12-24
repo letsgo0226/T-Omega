@@ -1,4 +1,4 @@
-name: T-Omega ST00 offline verification
+name: T-Omega ST00-ST05 bounded offline verification
 on:
   push:
     branches: [t-omega-st00]
@@ -9,7 +9,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - run: python3 -I research/offline.py
+
+      - name: Verify immutable canonical core
+        run: python3 -I tests/verify_core.py
+      - name: Reproduce public-data backtest without network or account access
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd research/st02
+          sha256sum -c DATA-SHA256SUMS
+          cp reports/all-results.json "$RUNNER_TEMP/all-results.json"
+          cp reports/selection-lock.json "$RUNNER_TEMP/selection-lock.json"
+          python3 -I model.py
+          python3 -I compare_reports.py "$RUNNER_TEMP/all-results.json" reports/all-results.json
+          python3 -I compare_reports.py "$RUNNER_TEMP/selection-lock.json" reports/selection-lock.json
+          python3 -I -m unittest discover -s tests -p 'test_*.py' -v
