@@ -1,0 +1,15 @@
+name: T-Omega ST00 offline verification
+on:
+  push:
+    branches: [t-omega-st00]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -I research/offline.py
