@@ -1,0 +1,30 @@
+{
+  "checked_taiwan_date":"2026-12-25",
+  "scope":"public documentation only; no personal account, live quote, transaction or legal advice",
+  "sources":{
+    "paypal_topup":"https://www.paypal.com/tw/cshelp/article/%E5%A6%82%E4%BD%95%E5%BE%9E%E9%8A%80%E8%A1%8C%E6%96%B0%E5%A2%9E%E9%87%91%E9%A1%8D%E8%87%B3%E6%88%91%E7%9A%84-paypal-%E9%A4%98%E9%A1%8D%EF%BC%9F-help114?locale.x=zh_TW",
+    "paypal_withdraw":"https://www.paypal.com/tw/cshelp/article/%E5%A6%82%E4%BD%95%E5%BE%9E%E6%88%91%E7%9A%84-paypal-%E5%B8%B3%E6%88%B6%E5%8F%96%E5%BE%97%E4%BA%A4%E6%98%93%E6%AC%BE%E9%A0%85%EF%BC%9F-help394",
+    "paypal_pyusd":"https://securepayments.paypal.com/us/cshelp/article/where-is-pyusd-available-help1326",
+    "paypal_payouts":"https://developer.paypal.com/payouts/supported-features/",
+    "paypal_agreement":"https://www.paypal.com/tw/legalhub/paypal/useragreement-full",
+    "binance_fiat":"https://www.binance.com/en/fiat/withdraw/TWD",
+    "taiwan_aml":"https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
+    "taiwan_vasp":"https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400162",
+    "paypal_sandbox":"https://developer.paypal.com/sandbox-testing/overview",
+    "paypal_idempotency":"https://developer.paypal.com/api/payouts/customize",
+    "binance_testnet":"https://developers.binance.com/en/docs/introduction"
+  },
+  "edges":[
+    {"id":"binance_to_paypal_fiat","source":"BINANCE_SETTLED","target":"PAYPAL_TW_BALANCE","support":"unknown","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["binance_fiat","paypal_payouts"],"finding":"No documented direct account-specific settlement channel established."},
+    {"id":"binance_to_own_tw_bank","source":"BINANCE_SETTLED","target":"OWN_TW_BANK","support":"unknown","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["binance_fiat","taiwan_aml"],"finding":"Public fiat page requires login for methods; no actual account lookup or eligibility verified."},
+    {"id":"binance_to_registered_vasp","source":"BINANCE_SETTLED","target":"OWN_REGISTERED_VASP","support":"unknown","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["taiwan_aml","taiwan_vasp"],"finding":"Abstract candidate only; no institution, asset, transfer permission or license match verified."},
+    {"id":"vasp_to_own_bank","source":"OWN_REGISTERED_VASP","target":"OWN_TW_BANK","support":"unknown","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["taiwan_vasp"],"finding":"Registration does not establish supported asset/currency, bank access or individual account eligibility."},
+    {"id":"bank_topup_paypal","source":"OWN_TW_BANK","target":"PAYPAL_TW_BALANCE","support":"blocked","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["paypal_topup"],"finding":"Taiwan account balance top-up unavailable; linked card for paying is a different function."},
+    {"id":"paypal_withdraw_bank","source":"PAYPAL_TW_BALANCE","target":"OWN_TW_BANK","support":"documented","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["paypal_withdraw","paypal_agreement"],"finding":"Withdrawal in this direction documented, subject to conditions; cannot reverse direction."},
+    {"id":"binance_external_crypto_to_paypal","source":"BINANCE_SETTLED","target":"PAYPAL_TW_PYUSD","support":"unknown","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["paypal_pyusd","taiwan_aml"],"finding":"Taiwan feature list does not explicitly include external crypto transfers; no direct route verified."},
+    {"id":"paypal_pyusd_sell","source":"PAYPAL_TW_PYUSD","target":"PAYPAL_TW_BALANCE","support":"documented","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["paypal_pyusd","paypal_agreement"],"finding":"Selling PYUSD is listed, subject to location/account conditions; does not establish an external deposit leg."},
+    {"id":"payouts_service_to_paypal","source":"AUTHORIZED_PAYOUTS_SERVICE","target":"PAYPAL_TW_BALANCE","support":"unknown","legal":"unknown","account":"unknown","authorization":"blocked","cost":"unknown","source_refs":["paypal_payouts"],"finding":"Taiwan absent from eligible feature table and explicitly excluded from automatic currency conversion; no specific eligibility confirmed."}
+  ],
+  "github_is_funds_node":false,
+  "live_execution":false
+}

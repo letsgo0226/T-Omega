@@ -1,0 +1,26 @@
+test_mismatch (test_ufb.Adapter.test_mismatch) ... ok
+test_pending (test_ufb.Adapter.test_pending) ... ok
+test_success_needs_receipt (test_ufb.Adapter.test_success_needs_receipt) ... ok
+test_bounds (test_ufb.Graph.test_bounds) ... ok
+test_budget (test_ufb.Graph.test_budget) ... ok
+test_documented_not_verified (test_ufb.Graph.test_documented_not_verified) ... ok
+test_independent_enumeration (test_ufb.Graph.test_independent_enumeration) ... ok
+test_no_path (test_ufb.Graph.test_no_path) ... ok
+test_one_unknown_blocks (test_ufb.Graph.test_one_unknown_blocks) ... ok
+test_public_graph (test_ufb.Graph.test_public_graph) ... ok
+test_synthetic_pareto (test_ufb.Graph.test_synthetic_pareto) ... ok
+test_abrupt_process_exit (test_ufb.LedgerTests.test_abrupt_process_exit) ... ok
+test_after_commit (test_ufb.LedgerTests.test_after_commit) ... ok
+test_before_commit (test_ufb.LedgerTests.test_before_commit) ... ok
+test_collision (test_ufb.LedgerTests.test_collision) ... ok
+test_commit_replay (test_ufb.LedgerTests.test_commit_replay) ... ok
+test_concurrent_replay (test_ufb.LedgerTests.test_concurrent_replay) ... ok
+test_deleted_account_no_repair (test_ufb.LedgerTests.test_deleted_account_no_repair) ... ok
+test_overdraw (test_ufb.LedgerTests.test_overdraw) ... ok
+test_real_mode_rejected (test_ufb.LedgerTests.test_real_mode_rejected) ... ok
+test_tamper_detected (test_ufb.LedgerTests.test_tamper_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.110s
+
+OK
